@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Diario — Baruni</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --high: #ef4444;
+      --med: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 16px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    header { margin-bottom: 20px; border-bottom: 1px solid #334155; padding-bottom: 12px; }
+    header h1 { font-size: 1.4rem; color: var(--accent); }
+    header p { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
+    .controls { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+    input, button {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid #334155;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    input { flex: 1; min-width: 180px; }
+    button { cursor: pointer; font-weight: 600; }
+    button.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 14px;
+      border-left: 4px solid var(--accent);
+    }
+    .card.alta { border-left-color: var(--high); }
+    .card.media { border-left-color: var(--med); }
+    .meta { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--muted); margin-bottom: 8px; }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-weight: bold;
+      color: #fff;
+      font-size: 0.7rem;
+    }
+    .badge.alta { background: var(--high); }
+    .badge.media { background: var(--med); color: #0f172a; }
+    .card h2 { font-size: 1.05rem; margin-bottom: 10px; line-height: 1.35; }
+    .content { font-size: 0.92rem; line-height: 1.5; white-space: pre-wrap; color: #e2e8f0; }
+    #estado { text-align: center; color: var(--muted); padding: 30px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Agentes Baruni — Resumen Móvil</h1>
+    <p id="fecha-sub">Cargando última lectura...</p>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="buscador" placeholder="Buscar tema (ej. Sinaloa, IA, DOF)...">
+    <button id="btn-todos" class="active">Todos</button>
+    <button id="btn-alta">Solo Alta</button>
+  </div>
+
+  <main id="lista"></main>
+  <p id="estado"></p>
+
+  <script>
+    let datos = [];
+    let filtroRelevancia = "TODOS";
+
+    async function cargarDatos() {
+      try {
+        const res = await fetch("./ultimo_resumen.json?v=" + Date.now());
+        if (!res.ok) throw new Error("No se encontró ultimo_resumen.json");
+        datos = await res.json();
+        if (datos.length > 0) {
+          document.getElementById("fecha-sub").textContent =
+            `Última actualización: ${datos[0].fecha} · ${datos.length} hallazgo(s)`;
+        }
+        renderizar();
+      } catch (err) {
+        document.getElementById("estado").textContent =
+          "Aún no hay datos cargados en ultimo_resumen.json.";
+      }
+    }
+
+    function obtenerRelevancia(texto) {
+      const upper = texto.toUpperCase();
+      if (upper.includes("RELEVANCIA: ALTA")) return "alta";
+      return "media";
+    }
+
+    function renderizar() {
+      const textoBusqueda = document.getElementById("buscador").value.toLowerCase();
+      const cont = document.getElementById("lista");
+      cont.innerHTML = "";
+
+      const filtrados = datos.filter(item => {
+        const rel = obtenerRelevancia(item.analisis);
+        const coincideRel = filtroRelevancia === "TODOS" || rel === "alta";
+        const coincideTexto =
+          item.archivo.toLowerCase().includes(textoBusqueda) ||
+          item.analisis.toLowerCase().includes(textoBusqueda);
+        return coincideRel && coincideTexto;
+      });
+
+      if (filtrados.length === 0) {
+        document.getElementById("estado").textContent = "Sin resultados con ese filtro.";
+        return;
+      }
+      document.getElementById("estado").textContent = "";
+
+      filtrados.forEach(item => {
+        const rel = obtenerRelevancia(item.analisis);
+        const div = document.createElement("article");
+        div.className = `card ${rel}`;
+        div.innerHTML = `
+          <div class="meta">
+            <span>${item.categoria}</span>
+            <span class="badge ${rel}">${rel.toUpperCase()}</span>
+          </div>
+          <h2>${item.archivo}</h2>
+          <div class="content">${item.analisis.replace(/</g, "&lt;").replace(/>/g, "&gt;")}</div>
+        `;
+        cont.appendChild(div);
+      });
+    }
+
+    document.getElementById("buscador").addEventListener("input", renderizar);
+    document.getElementById("btn-todos").addEventListener("click", (e) => {
+      filtroRelevancia = "TODOS";
+      e.target.classList.add("active");
+      document.getElementById("btn-alta").classList.remove("active");
+      renderizar();
+    });
+    document.getElementById("btn-alta").addEventListener("click", (e) => {
+      filtroRelevancia = "ALTA";
+      e.target.classList.add("active");
+      document.getElementById("btn-todos").classList.remove("active");
+      renderizar();
+    });
+
+    cargarDatos();
+  </script>
+</body>
+</html>
