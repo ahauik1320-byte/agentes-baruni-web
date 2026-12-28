@@ -109,6 +109,7 @@
     <button class="tab-btn active" data-tab="lecturas">📰 Lecturas</button>
     <button class="tab-btn" data-tab="diario">🌙 Diario</button>
     <button class="tab-btn" data-tab="oportunidades">🎯 Oportunidades</button>
+    <button class="tab-btn" data-tab="cliente">💼 Cliente</button>
   </nav>
 
   <!-- VISTA 1: LECTURAS -->
@@ -142,6 +143,11 @@
   <section id="view-oportunidades" class="view">
     <div id="lista-oportunidades"></div>
     <p id="estado-oportunidades" style="text-align:center; color:var(--muted); padding:20px 0;"></p>
+  </section>
+  <!-- VISTA 4: CLIENTE SIMULADO -->
+  <section id="view-cliente" class="view">
+    <div id="contenido-cliente"></div>
+    <p id="estado-cliente" style="text-align:center; color:var(--muted); padding:20px 0;"></p>
   </section>
 
   <script>
@@ -360,6 +366,39 @@ async function cargarOportunidades() {
     }
 
     cargarOportunidades();
+async function cargarCliente() {
+      const cont = document.getElementById("contenido-cliente");
+      const estado = document.getElementById("estado-cliente");
+      try {
+        const res = await fetch("./caso_cliente.json?v=" + Date.now());
+        if (!res.ok) throw new Error("Sin archivo");
+        const c = await res.json();
+        estado.textContent = "";
+        const stack = (c.stack_sugerido || []).map(s => `<span class="badge media" style="margin-right:6px;">${s}</span>`).join("");
+        const reqs = (c.requisitos || []).map(r => `<li style="margin-bottom:6px;">${r}</li>`).join("");
+        const crit = (c.criterios_aceptacion || []).map(a => `<li style="margin-bottom:6px;">${a}</li>`).join("");
+        cont.innerHTML = `
+          <article class="card alta">
+            <div class="meta">
+              <span>${c.cliente_rol} · ${c.empresa_referencia}</span>
+              <span class="badge alta">${c.nivel || "CASO"}</span>
+            </div>
+            <h2>${c.titulo}</h2>
+            <div style="margin-bottom:10px;">${stack}</div>
+            <p class="content" style="margin-bottom:12px;">${c.contexto_negocio}</p>
+            <h2 style="font-size:0.95rem; margin-top:10px;">Requisitos del Cliente</h2>
+            <ul style="padding-left:18px; font-size:0.9rem; line-height:1.45; margin-bottom:12px;">${reqs}</ul>
+            <h2 style="font-size:0.95rem;">Criterios de Aceptación</h2>
+            <ul style="padding-left:18px; font-size:0.9rem; line-height:1.45; margin-bottom:10px;">${crit}</ul>
+            <p style="font-size:0.8rem; color:var(--muted);"><em>Inspirado en: ${c.fuente_inspiracion || "Contexto del día"}</em></p>
+          </article>
+        `;
+      } catch {
+        estado.textContent = "Aún no hay caso del cliente en caso_cliente.json.";
+      }
+    }
+
+    cargarCliente();
     cargarDatos();
     renderDiario();
   </script>

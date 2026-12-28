@@ -1,11 +1,20 @@
 [
   {
-    "fuente": "Remotive (Coalition Technologies)",
+    "fuente": "Remotive (Coalition Technologies )",
     "region": "EE.UU./Canadá/Remoto (Worldwide)",
     "titulo": "Remote Office Assistant",
-    "resumen": "Encaja bien por la experiencia del usuario en operaciones y tareas administrativas.\nPide manejo de reportería, entrada de datos y operaciones internas de forma bilingüe.",
+    "resumen": "Pide tareas administrativas, reporting y entrada de datos. Encaja por tus habilidades analíticas y manejo de operaciones internas.",
     "relevancia": "ALTA",
     "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+    "fecha": "2026-12-27"
+  },
+  {
+    "fuente": "Jobicy (Unite Us)",
+    "region": "Remoto (USA)",
+    "titulo": "Operations Analyst",
+    "resumen": "Requiere crear procesos, administración técnica y eficiencia operativa. Ideal para tu perfil combinado de operaciones y análisis.",
+    "relevancia": "ALTA",
+    "url": "https://jobicy.com/jobs/172278-operations-analyst-6",
     "fecha": "2026-12-27"
   }
 ]

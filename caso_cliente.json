@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-12-27",
+  "cliente_rol": "Ing. Roberto Gaxiola, Director de Operaciones en Grupo Logístico del Noroeste",
+  "empresa_referencia": "Unite Us / Operaciones Regionales Sinaloa",
+  "titulo": "Auditoría Predictiva de Eficiencia Operativa y Detección de Desviaciones Financieras en Flotas Municipales",
+  "nivel": "Avanzado",
+  "stack_sugerido": [
+    "Python",
+    "BigQuery",
+    "SQL",
+    "Tableau"
+  ],
+  "contexto_negocio": "Necesito evaluar el rendimiento operativo de nuestra flota de distribución cruzando telemetría de rutas con las recientes observaciones financieras en municipios como Elota. Requiero un análisis riguroso en BigQuery y Python para identificar anomalías de consumo, patrones de adjudicación y eficiencia de personal bajo escenarios meteorológicos cambiantes en Sinaloa.",
+  "requisitos": [
+    "Desarrollar un script en Python para ingestar y limpiar datos de telemetría de flota y cruzar con registros de gasto municipal observados.",
+    "Escribir consultas SQL avanzadas en BigQuery para detectar anomalías estadísticas en consumo de combustible y tiempos muertos por ruta.",
+    "Diseñar un tablero en Tableau que contraste la eficiencia operativa real frente a los reportes de adjudicaciones y pronósticos meteorológicos de la región."
+  ],
+  "criterios_aceptacion": [
+    "Modelo en Python con precisión superior al 85% en la detección de rutas con sobrecostos injustificados.",
+    "Consultas en BigQuery optimizadas que procesen más de 500,000 registros de telemetría en menos de 10 segundos.",
+    "Tablero interactivo en Tableau validado con KPIs claros de eficiencia operativa y alertas de riesgo financiero."
+  ],
+  "fuente_inspiracion": "COLUMNAS POLÍTICAS.pdf (Observaciones financieras en Elota) y Jobicy (Operations Analyst en Unite Us)"
+}
