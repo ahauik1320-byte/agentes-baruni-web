@@ -1,19 +1,17 @@
 {
-  "fecha": "2026-12-27",
-  "titulo_proyecto": "Modelado Predictivo de Adherencia Operativa y Mitigación de Anomalías en Flotas de Distribución ante Contingencias Climáticas y Financieras en el Sur de Sinaloa",
-  "carpeta_local": "C:\\Agentes_Baruni\\salidas\\paquete_publicacion\\2026-12-27_sinaloa-logistics-predictive-modeling",
-  "post_linkedin": "🚀 ¿Cómo blindar la logística y las operaciones de flotas ante contingencias climáticas y financieras en el sur de Sinaloa?\n\nAnte los retos operativos en Mazatlán y Elota, hemos desarrollado una solución integral de ingeniería de datos inspirada en los requerimientos de análisis de operaciones:\n\n📊 Stack aplicado:\n• Python & R para modelado predictivo de adherencia y alertas meteorológicas.\n• BigQuery SQL avanzado para auditoría de costos de combustible y detección de anomalías.\n• Tableau para tableros ejecutivos interactivos en tiempo real por municipio.\n\nCon este enfoque, logramos superar el estándar de precisión en alertas logísticas y detectar desviaciones operativas críticas de manera automatizada.\n\nDescubre el código fuente, la estructura y el caso práctico completo en nuestro repositorio de GitHub.\n\n#DataEngineering #Logística #BigQuery #Python #Tableau #Analytics #Sinaloa",
-  "readme_preview": "# Modelado Predictivo de Adherencia Operativa y Mitigación de Anomalías en Flotas de Distribución\n\n## Objetivo\nImplementar una arquitectura de datos analítica para Grupo Logístico del Noroeste (Mazatlán) que permita cruzar variables meteorológicas (SMN, Pacífico Norte) con tiempos históricos de entrega, mitigando riesgos operativos y garantizando blindaje financiero en rutas del sur de Sinaloa (incluyendo Mazatlán y Elota).\n\n## Stack Tecnológico\n- **BigQuery:** Auditoría avanzada de costos de co",
-  "medium_preview": "# Modelado Predictivo de Adherencia Operativa y Mitigación de Anomalías en Flotas\n\n## Subtítulo\nCómo blindar la logística regional en el sur de Sinaloa ante contingencias climáticas y financieras utilizando BigQuery, Python y Tableau.\n\n## Problema\nLas operaciones logísticas en regiones como Mazatlán y Elota enfrentan un doble desafío: condiciones meteorológicas invernales adversas que impactan los tiempos de tránsito y la necesidad estricta de auditar procesos internos para asegurar la transpare",
+  "fecha": "2026-12-28",
+  "titulo_proyecto": "Modelado de Resiliencia en Cadenas de Suministro de Exportación ante Ciberincidentes y Riesgos Operativos",
+  "carpeta_local": "C:\\Agentes_Baruni\\salidas\\paquete_publicacion\\2026-12-28_resiliencia-logistica-sinaloa",
+  "post_linkedin": "🚀 ¿Cómo la ingeniería de datos fortalece las cadenas de suministro de exportación en México?\n\nCon el país consolidado en el 7° lugar mundial en exportación de mercancías, la gestión logística en regiones clave como el sur de Sinaloa enfrenta retos operativos y de ciberseguridad sin precedentes.\n\nHe publicado un caso práctico avanzado enfocado en:\n🔹 Procesamiento masivo de telemetría de flotas con BigQuery.\n🔹 Detección de anomalías operativas mediante Machine Learning (Isolation Forest en Python).\n🔹 Visualización de KPIs de eficiencia y riesgos en Tableau.\n\nRevisa el repositorio completo y los scripts de inicio en GitHub.\n\n#DataEngineering #SupplyChain #BigQuery #Python #Tableau #Logistica",
+  "readme_preview": "# Modelado de Resiliencia en Cadenas de Suministro de Exportación\n\n## Objetivo del Proyecto\nDesarrollar un pipeline analítico avanzado para auditar el rendimiento de flotas de transporte en el sur de Sinaloa, cruzando telemetría operativa con alertas de ciberseguridad y riesgos en carreteras, optimizando rutas de exportación.\n\n## Stack Tecnológico\n- **SQL / BigQuery**: Procesamiento masivo de registros de telemetría.\n- **Python / R**: Detección de anomalías mediante Machine Learning (Isolation F",
+  "medium_preview": "# Modelado de Resiliencia en Cadenas de Suministro de Exportación ante Ciberincidentes\n\n## Subtítulo\nCómo blindar la telemetría de flotas logísticas en el sur de Sinaloa utilizando BigQuery, Python y análisis predictivo avanzado.\n\n## El Problema\nCon el ascenso de México al séptimo lugar mundial en exportación de mercancías, las operaciones logísticas enfrentan una doble presión: optimizar las rutas hacia los puertos y mitigar el impacto de ciberincidentes y riesgos de seguridad en carreteras.\n\n#",
   "enlaces_usados": [
-    "https://jobicy.com/jobs/172278-operations-analyst-6"
+    "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
   ],
   "qa_estado": "REVISAR",
   "qa_hallazgos": [
-    "El caso original exige cruzar telemetría GPS con polígonos de riesgo de seguridad y ciberdelitos, pero el post de LinkedIn, el README y Medium introdujeron 'contingencias climáticas', 'variables meteorológicas' y 'condiciones invernales' que no estaban en el caso original.",
-    "El post de LinkedIn incluye afirmaciones vagas sin respaldo como 'logramos superar el estándar de precisión en alertas logísticas', lo cual constituye una promesa exagerada.",
-    "El texto del README se encuentra truncado en su stack tecnológico ('auditoría avanzada de costos de co').",
-    "El texto de Medium está incompleto y corta abruptamente al final ('asegurar la transpare').",
-    "Se omitieron requerimientos clave del cliente en la documentación, como el análisis específico de telemetría de flota para prevenir ciberdelitos y fallas en dispositivos, reemplazándolos por temáticas meteorológicas ajenas al requerimiento."
+    "El README se encuentra incompleto (texto truncado en 'Isolation F').",
+    "Falta mencionar explícitamente el volumen de 500,000 registros de telemetría requerido por el cliente en la documentación.",
+    "El post de LinkedIn y los extractos no mencionan los criterios de aceptación específicos del caso (ej. los tiempos de procesamiento en BigQuery o la tasa del 95% de detección de anomalías)."
   ]
 }

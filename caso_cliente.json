@@ -1,25 +1,26 @@
 {
   "fecha": "2026-12-28",
-  "cliente_rol": "Ing. Roberto Madero, Director de Operaciones en Grupo Logístico del Noroeste",
-  "empresa_referencia": "Coalition Technologies / Unite Us (Adaptado a operaciones de exportación en Sinaloa)",
-  "titulo": "Modelado Geoespacial de Corredores Logísticos de Exportación y Detección de Ciber-Anomalías en Telemetría de Flota",
+  "cliente_rol": "Ing. Roberto Beltrán, Director de Operaciones en Logística Integral del Noroeste (Mazatlán)",
+  "empresa_referencia": "Coalition Technologies / Sector Logístico y de Exportación de Sinaloa",
+  "titulo": "Modelado de Resiliencia en Cadenas de Suministro de Exportación ante Ciberincidentes y Riesgos Operativos",
   "nivel": "Avanzado",
   "stack_sugerido": [
+    "SQL",
     "BigQuery",
-    "Python",
     "R",
+    "Python",
     "Tableau"
   ],
-  "contexto_negocio": "Con el ascenso de México al séptimo lugar mundial en exportación de mercancías, nuestras rutas desde el sur de Sinaloa hacia las aduanas del norte y centros logísticos nacionales exigen mayor precisión operativa. Requiero integrar flujos masivos de telemetría de nuestra flota con bases de datos geoespaciales para mitigar riesgos de seguridad, asegurar la trazabilidad y optimizar tiempos de tránsito ante incidentes de ciberdelitos y reportes de intermitencia en dispositivos.",
+  "contexto_negocio": "Con el ascenso de México al séptimo lugar en exportación de mercancías, nuestra flota en el sur de Sinaloa enfrenta una doble presión: optimizar las rutas de salida hacia los puertos y blindar la telemetría ante incidentes de ciberseguridad y reportes de seguridad en carreteras. Necesitamos un modelo analítico robusto para auditar el rendimiento y detectar anomalías en tiempo real.",
   "requisitos": [
-    "Desarrollar una consulta en BigQuery para cruzar millones de registros de telemetría GPS con polígonos de riesgo de seguridad reportados en autopistas del noroeste.",
-    "Implementar un script en Python/R que aplique modelos de detección de anomalías para identificar paradas no autorizadas y posibles interferencias en los sistemas de comunicación de las unidades.",
-    "Diseñar un dashboard interactivo en Tableau que exponga el rendimiento operativo de los operadores, el consumo de combustible por corredor de exportación y alertas tempranas de desvíos de ruta."
+    "Diseñar una consulta en BigQuery y SQL para procesar más de 500,000 registros de telemetría de flota, cruzando marcas de tiempo con alertas de ciberdelitos y reportes de incidentes viales.",
+    "Desarrollar un script en R o Python que implemente un algoritmo de detección de anomalías (Isolation Forest o DBSCAN) sobre los tiempos de tránsito y paradas no autorizadas en las rutas de exportación sinaloenses.",
+    "Construir un dashboard interactivo en Tableau que exponga los KPIs de eficiencia logística, riesgos de seguridad en rutas y desvíos financieros por consumo de combustible."
   ],
   "criterios_aceptacion": [
-    "El pipeline en BigQuery procesa un volumen simulado de más de 500 mil registros de ruta en menos de 45 segundos sin errores de sintaxis geoespacial.",
-    "El modelo predictivo en Python identifica correctamente al menos el 90% de las anomalías simuladas en los tiempos de tránsito sin generar falsos positivos masivos.",
-    "El tablero en Tableau incluye filtros dinámicos por región de Sinaloa y muestra claramente los costos asociados a las desviaciones de ruta y riesgos detectados."
+    "El pipeline en BigQuery procesa los datos en menos de 45 segundos sin errores de sintaxis.",
+    "El modelo predictivo identifica al menos un 95% de las desviaciones anómalas en los corredores logísticos evaluados.",
+    "El tablero en Tableau incluye filtros dinámicos por zona de riesgo en Sinaloa y permite exportar reportes ejecutivos automatizados."
   ],
-  "fuente_inspiracion": "México asciende al séptimo lugar mundial en exportación de mercancías y reportan incidentes de seguridad y ciberdelitos (28122026_AHGO_01.pdf) cruzado con vacantes de Operations Analyst y Remote Office Assistant."
+  "fuente_inspiracion": "Reporte de México en el séptimo lugar mundial en exportación de mercancías y alertas de ciberdelitos (28122026_AHGO_01.pdf)"
 }
