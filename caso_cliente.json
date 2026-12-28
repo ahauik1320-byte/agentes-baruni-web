@@ -1,25 +1,26 @@
 {
   "fecha": "2026-12-27",
-  "cliente_rol": "Ing. Roberto Gaxiola, Director de Operaciones en Grupo Logístico del Noroeste",
+  "cliente_rol": "Ing. Roberto Beltrán, Director de Operaciones en Grupo Logístico del Noroeste",
   "empresa_referencia": "Unite Us / Operaciones Regionales Sinaloa",
-  "titulo": "Auditoría Predictiva de Eficiencia Operativa y Detección de Desviaciones Financieras en Flotas Municipales",
+  "titulo": "Mitigación de Riesgos Logísticos por Clima Extremo y Auditoría de Eficiencia de Flota bajo Restricciones Presupuestales Municipales",
   "nivel": "Avanzado",
   "stack_sugerido": [
-    "Python",
-    "BigQuery",
     "SQL",
+    "BigQuery",
+    "R",
+    "Python",
     "Tableau"
   ],
-  "contexto_negocio": "Necesito evaluar el rendimiento operativo de nuestra flota de distribución cruzando telemetría de rutas con las recientes observaciones financieras en municipios como Elota. Requiero un análisis riguroso en BigQuery y Python para identificar anomalías de consumo, patrones de adjudicación y eficiencia de personal bajo escenarios meteorológicos cambiantes en Sinaloa.",
+  "contexto_negocio": "Hola. Para este cierre de diciembre de 2026 en Mazatlán, enfrentamos el reto de coordinar nuestra flota de distribución regional considerando los reportes meteorológicos adversos en el Pacífico Norte y las recientes observaciones financieras en municipios clave como Elota. Necesito que diseñes un modelo analítico para auditar el rendimiento operativo y detectar anomalías de costos antes de que impacten nuestra rentabilidad.",
   "requisitos": [
-    "Desarrollar un script en Python para ingestar y limpiar datos de telemetría de flota y cruzar con registros de gasto municipal observados.",
-    "Escribir consultas SQL avanzadas en BigQuery para detectar anomalías estadísticas en consumo de combustible y tiempos muertos por ruta.",
-    "Diseñar un tablero en Tableau que contraste la eficiencia operativa real frente a los reportes de adjudicaciones y pronósticos meteorológicos de la región."
+    "Construir una consulta en BigQuery (usando SQL) que cruce telemetría de consumo de combustible de la flota con los reportes meteorológicos históricos y actuales de Sinaloa.",
+    "Desarrollar un script en R o Python para aplicar técnicas de modelado predictivo que identifiquen desviaciones presupuestales y patrones atípicos de gasto operativo por ruta.",
+    "Diseñar un dashboard ejecutivo en Tableau que visualice el impacto del clima en los tiempos de entrega y señale los centros de costo con mayor opacidad o ineficiencia."
   ],
   "criterios_aceptacion": [
-    "Modelo en Python con precisión superior al 85% en la detección de rutas con sobrecostos injustificados.",
-    "Consultas en BigQuery optimizadas que procesen más de 500,000 registros de telemetría en menos de 10 segundos.",
-    "Tablero interactivo en Tableau validado con KPIs claros de eficiencia operativa y alertas de riesgo financiero."
+    "El pipeline en BigQuery debe procesar más de 100,000 registros de telemetría en menos de 45 segundos.",
+    "El modelo predictivo debe arrojar un margen de error menor al 8% en la estimación de costos por kilómetro recorrido bajo condiciones climáticas adversas.",
+    "El tablero en Tableau debe incluir alertas automatizadas para aquellas unidades o rutas con desviaciones de combustible superiores al 15% respecto al promedio municipal."
   ],
-  "fuente_inspiracion": "COLUMNAS POLÍTICAS.pdf (Observaciones financieras en Elota) y Jobicy (Operations Analyst en Unite Us)"
+  "fuente_inspiracion": "Cruzando el Pronóstico Meteorológico General para Sinaloa del 27 de dic de 2026, las observaciones financieras municipales en Elota y la vacante de Operations Analyst de Unite Us."
 }
