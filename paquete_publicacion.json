@@ -10,9 +10,10 @@
   ],
   "qa_estado": "REVISAR",
   "qa_hallazgos": [
-    "El post de LinkedIn afirma 'logramos superar el estándar de precisión en alertas logísticas', lo cual constituye una promesa exagerada o dato presentado como hecho real sin respaldo en los criterios de aceptación (que exigen 85%).",
-    "El preview del README se encuentra truncado abruptamente en la sección del Stack Tecnológico ('- **BigQuery:** Auditoría avanzada de costos de co').",
-    "El preview de Medium se encuentra truncado abruptamente al final del párrafo del problema ('...asegurar la transpare').",
-    "Falta verificar en el README y artículos la implementación explícita de los umbrales requeridos (85% de precisión y segregación de costos >20% de la media de la flota)."
+    "El caso original exige cruzar telemetría GPS con polígonos de riesgo de seguridad y ciberdelitos, pero el post de LinkedIn, el README y Medium introdujeron 'contingencias climáticas', 'variables meteorológicas' y 'condiciones invernales' que no estaban en el caso original.",
+    "El post de LinkedIn incluye afirmaciones vagas sin respaldo como 'logramos superar el estándar de precisión en alertas logísticas', lo cual constituye una promesa exagerada.",
+    "El texto del README se encuentra truncado en su stack tecnológico ('auditoría avanzada de costos de co').",
+    "El texto de Medium está incompleto y corta abruptamente al final ('asegurar la transpare').",
+    "Se omitieron requerimientos clave del cliente en la documentación, como el análisis específico de telemetría de flota para prevenir ciberdelitos y fallas en dispositivos, reemplazándolos por temáticas meteorológicas ajenas al requerimiento."
   ]
 }
