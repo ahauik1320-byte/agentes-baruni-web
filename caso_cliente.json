@@ -1,26 +1,25 @@
 {
   "fecha": "2026-12-27",
-  "cliente_rol": "Ing. Roberto Beltrán, Director de Operaciones en Grupo Logístico del Noroeste",
-  "empresa_referencia": "Unite Us / Operaciones Regionales Sinaloa",
-  "titulo": "Mitigación de Riesgos Logísticos por Clima Extremo y Auditoría de Eficiencia de Flota bajo Restricciones Presupuestales Municipales",
+  "cliente_rol": "Carlos Beltrán, Director de Operaciones en Grupo Logístico del Noroeste (Mazatlán)",
+  "empresa_referencia": "Unite Us / Operaciones Logísticas Regionales",
+  "titulo": "Modelado Predictivo de Adherencia Operativa y Mitigación de Anomalías en Flotas de Distribución ante Contingencias Climáticas y Financieras en el Sur de Sinaloa",
   "nivel": "Avanzado",
   "stack_sugerido": [
-    "SQL",
     "BigQuery",
-    "R",
     "Python",
+    "R",
     "Tableau"
   ],
-  "contexto_negocio": "Hola. Para este cierre de diciembre de 2026 en Mazatlán, enfrentamos el reto de coordinar nuestra flota de distribución regional considerando los reportes meteorológicos adversos en el Pacífico Norte y las recientes observaciones financieras en municipios clave como Elota. Necesito que diseñes un modelo analítico para auditar el rendimiento operativo y detectar anomalías de costos antes de que impacten nuestra rentabilidad.",
+  "contexto_negocio": "Hola. Necesitamos que te pongas la camiseta de inmediato aquí en Mazatlán. Enfrentamos un doble desafío: por un lado, las recientes observaciones financieras en municipios vecinos como Elota y las presiones sobre adjudicaciones nos exigen blindar nuestros procesos internos de compras y flujos operativos; por el otro, el pronóstico meteorológico invernal nos obliga a recalibrar las rutas de distribución para evitar mermas. Requiero que cruces estas variables para asegurar la eficiencia de nuestra flota.",
   "requisitos": [
-    "Construir una consulta en BigQuery (usando SQL) que cruce telemetría de consumo de combustible de la flota con los reportes meteorológicos históricos y actuales de Sinaloa.",
-    "Desarrollar un script en R o Python para aplicar técnicas de modelado predictivo que identifiquen desviaciones presupuestales y patrones atípicos de gasto operativo por ruta.",
-    "Diseñar un dashboard ejecutivo en Tableau que visualice el impacto del clima en los tiempos de entrega y señale los centros de costo con mayor opacidad o ineficiencia."
+    "Desarrollar un pipeline en Python/R que ingeste datos meteorológicos diarios del SMN para el Pacífico Norte y cruce las alertas de temperatura/lluvia con los tiempos de entrega históricos en la zona sur de Sinaloa.",
+    "Construir un modelo en BigQuery utilizando SQL avanzado para auditar y detectar patrones atípicos de consumo de combustible y costos de mantenimiento, identificando posibles desviaciones operativas similares a riesgos de opacidad administrativa.",
+    "Diseñar un tablero ejecutivo en Tableau que visualice la eficiencia de rutas, el impacto del clima en los tiempos de tránsito y un índice de riesgo operativo por unidad."
   ],
   "criterios_aceptacion": [
-    "El pipeline en BigQuery debe procesar más de 100,000 registros de telemetría en menos de 45 segundos.",
-    "El modelo predictivo debe arrojar un margen de error menor al 8% en la estimación de costos por kilómetro recorrido bajo condiciones climáticas adversas.",
-    "El tablero en Tableau debe incluir alertas automatizadas para aquellas unidades o rutas con desviaciones de combustible superiores al 15% respecto al promedio municipal."
+    "El script de Python/R debe automatizar la alerta de retrasos logísticos con al menos un 85% de precisión basada en el pronóstico meteorológico.",
+    "La consulta SQL en BigQuery debe segregar y reportar automáticamente cualquier unidad con un costo por kilómetro que supere el 20% de la media de la flota.",
+    "El dashboard en Tableau debe ser interactivo, actualizarse en tiempo real y permitir al equipo de operaciones filtrar por municipio (incluyendo Mazatlán y Elota) para la toma de decisiones rápidas."
   ],
-  "fuente_inspiracion": "Cruzando el Pronóstico Meteorológico General para Sinaloa del 27 de dic de 2026, las observaciones financieras municipales en Elota y la vacante de Operations Analyst de Unite Us."
+  "fuente_inspiracion": "Cruce entre las observaciones financieras de Elota, el pronóstico meteorológico para Sinaloa del 27 de diciembre de 2026 y la vacante de Operations Analyst de Unite Us."
 }

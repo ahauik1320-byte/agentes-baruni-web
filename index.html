@@ -110,6 +110,7 @@
     <button class="tab-btn" data-tab="diario">🌙 Diario</button>
     <button class="tab-btn" data-tab="oportunidades">🎯 Oportunidades</button>
     <button class="tab-btn" data-tab="cliente">💼 Cliente</button>
+    <button class="tab-btn" data-tab="publicar">🚀 Publicar</button>
   </nav>
 
   <!-- VISTA 1: LECTURAS -->
@@ -149,7 +150,11 @@
     <div id="contenido-cliente"></div>
     <p id="estado-cliente" style="text-align:center; color:var(--muted); padding:20px 0;"></p>
   </section>
-
+  <!-- VISTA 5: PUBLICAR / QA -->
+<section id="view-publicar" class="view">
+  <div id="contenido-publicar"></div>
+  <p id="estado-publicar" style="text-align:center; color:var(--muted); padding:20px 0;"></p>
+</section>
   <script>
     // --- TABS ---
     document.querySelectorAll(".tab-btn").forEach(btn => {
@@ -399,6 +404,35 @@ async function cargarCliente() {
     }
 
     cargarCliente();
+async function cargarPublicar() {
+  const cont = document.getElementById("contenido-publicar");
+  const estado = document.getElementById("estado-publicar");
+  try {
+    const res = await fetch("./paquete_publicacion.json?v=" + Date.now());
+    if (!res.ok) throw new Error("Sin archivo");
+    const p = await res.json();
+    estado.textContent = "";
+    const qaColor = p.qa_estado === "APROBADO" ? "media" : "alta";
+    const hallazgos = (p.qa_hallazgos || []).map(h => `<li style="margin-bottom:6px;">${h}</li>`).join("");
+    cont.innerHTML = `
+      <article class="card ${qaColor}">
+        <div class="meta">
+          <span>QA Verificador · ${p.fecha}</span>
+          <span class="badge ${qaColor}" style="white-space:nowrap;flex-shrink:0;">${p.qa_estado}</span>
+        </div>
+        <h2>${p.titulo_proyecto}</h2>
+        ${hallazgos ? `<h2 style="font-size:0.95rem;margin-top:8px;">Observaciones QA</h2><ul style="padding-left:18px;font-size:0.88rem;line-height:1.45;margin-bottom:12px;">${hallazgos}</ul>` : ""}
+        <h2 style="font-size:0.95rem;margin-top:10px;">Borrador LinkedIn</h2>
+        <pre style="white-space:pre-wrap;font-family:inherit;font-size:0.88rem;line-height:1.45;background:rgba(255,255,255,0.04);padding:10px;border-radius:8px;margin-top:6px;">${p.post_linkedin || ""}</pre>
+        <p style="font-size:0.78rem;color:var(--muted);margin-top:10px;">Archivos en: ${p.carpeta_local || ""}</p>
+      </article>
+    `;
+  } catch {
+    estado.textContent = "Aún no hay paquete en paquete_publicacion.json.";
+  }
+}
+
+cargarPublicar();
     cargarDatos();
     renderDiario();
   </script>
