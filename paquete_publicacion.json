@@ -10,10 +10,10 @@
   ],
   "qa_estado": "REVISAR",
   "qa_hallazgos": [
-    "El caso original trata sobre el incremento del 58.2% en el precio del jitomate, aranceles de EE. UU. y costos de distribución, pero el paquete introduce temas inventados como 'ciberseguridad' y 'ciberincidentes' que no forman parte de los requisitos.",
-    "Faltan los requisitos críticos del cliente en el README: cruce con datos macroeconómicos de inflación agropecuaria/aranceles y el desarrollo del tablero en Tableau con alertas de pérdida financiera superior al 15%.",
-    "El post de LinkedIn menciona Machine Learning (Isolation Forest) y ciberseguridad, lo cual constituye una promesa exagerada y desviación del stack y objetivo analítico solicitado (BigQuery, Python, Tableau, SQL).",
-    "El archivo README está incompleto (termina cortado en 'Isolation F').",
-    "Se presentan datos macroeconómicos inventados o desalineados al contexto (como la mención del 7° lugar mundial en exportación de mercancías) que no figuran en el caso original de Agroexportadora del Valle de Culiacán."
+    "El post de LinkedIn y el README introducen conceptos no solicitados como 'ciberseguridad' y 'ciberincidentes', desviándose del caso original.",
+    "El caso original se centra en aranceles, incremento del precio del jitomate en Sinaloa y costos de distribución; el paquete introduce elementos de Machine Learning (Isolation Forest) no requeridos.",
+    "Falta mencionar explícitamente en el README los requisitos críticos del cliente: cruce de datos macroeconómicos de inflación/aranceles y el tablero de Tableau con alertas de pérdida financiera superior al 15%.",
+    "El preview del README está incompleto (termina cortado en 'Isolation F').",
+    "El post de LinkedIn incluye una afirmación general de contexto ('7° lugar mundial en exportación') sin conexión directa al problema específico de exportación de jitomate solicitado por el Ing. Roberto Gaxiola."
   ]
 }
