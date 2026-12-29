@@ -1,25 +1,25 @@
 {
   "fecha": "2026-12-29",
-  "cliente_rol": "Ing. Roberto Gaxiola, Director de Operaciones en Agroexportadora del Valle de Culiacán",
-  "empresa_referencia": "Echodyne / Coalition Technologies (Adaptado a cadena de suministro agrícola)",
-  "titulo": "Modelado de Exposición Arancelaria y Reasignación Dinámica de Flotas Agrícolas ante la Volatilidad del Jitomate en Sinaloa",
+  "cliente_rol": "Ing. Roberto Madero, Director de Operaciones en Logística Agrícola del Pacífico",
+  "empresa_referencia": "Sector Agroindustrial de Exportación / Remotive (Operaciones Remotas)",
+  "titulo": "Optimización Dinámica de Costos Logísticos y Mitigación de Margen ante el Impacto Arancelario del Jitomate en Sinaloa",
   "nivel": "Avanzado",
   "stack_sugerido": [
-    "BigQuery",
     "Python",
-    "Tableau",
-    "SQL"
+    "BigQuery",
+    "R",
+    "Tableau"
   ],
-  "contexto_negocio": "Hola. Necesito que te pongas la camiseta de inmediato. Con el incremento del 58.2% en el precio del jitomate reportado este diciembre por cambios de cultivo en Sinaloa y los nuevos aranceles de EE. UU., nuestra operación logística está sufriendo desviaciones severas en los costos de distribución hacia la frontera norte y los centros de abasto nacionales como Iztapalapa. Requiero que analices la telemetría de nuestras unidades y los costos marginales para blindar la rentabilidad de las rutas de exportación.",
+  "contexto_negocio": "Hola. Con el reciente incremento del 58.2% en el precio del jitomate al cierre de diciembre de 2026 impulsado por los nuevos aranceles de EE. UU. y cambios en los ciclos de cultivo locales en Sinaloa, nuestra flota de transporte primaria enfrenta presiones severas de márgenes. Necesito que diseñes un modelo analítico que cruce la telemetría de nuestras unidades con las fluctuaciones de precios en centrales de abasto (como Iztapalapa y Guadalajara) y la demanda de exportación vinculada al déficit comercial norteamericano, para reasignar dinámicamente rutas y minimizar mermas operativas.",
   "requisitos": [
-    "Extraer y procesar mediante BigQuery y Python el histórico de costos de combustible, tiempos de tránsito y mermas por variaciones de temperatura en las rutas de transporte desde Culiacán hasta los hubs de distribución.",
-    "Cruzar en un modelo analítico los datos macroeconómicos de inflación agropecuaria y aranceles con los costos operativos por kilómetro de nuestra flota.",
-    "Desarrollar un tablero interactivo en Tableau que permita simular escenarios de reasignación de rutas ante fluctuaciones extremas de precios y restricciones logísticas."
+    "Desarrollar un pipeline en Python para ingerir y limpiar datos históricos de telemetría de flota y precios de hortalizas en BigQuery.",
+    "Implementar un script en R para realizar un análisis de series de tiempo y regresión multivariada evaluando el impacto de los aranceles en los costos por kilómetro recorrido.",
+    "Construir un tablero ejecutivo en Tableau que simule escenarios de reasignación de rutas de exportación hacia el norte y centros de abasto nacionales según la volatilidad del precio del jitomate."
   ],
   "criterios_aceptacion": [
-    "El script en BigQuery/Python debe procesar más de 100,000 registros de telemetría y costos sin errores de rendimiento.",
-    "El tablero en Tableau debe incluir un panel de control de alertas tempranas para identificar rutas con riesgo de pérdida financiera superior al 15%.",
-    "Entregar un reporte ejecutivo con recomendaciones basadas en datos para optimizar los tiempos de entrega y mitigar el impacto arancelario antes del cierre fiscal."
+    "El modelo en BigQuery procesa más de 500,000 registros de telemetría y precios en menos de 15 segundos mediante consultas optimizadas.",
+    "El reporte en Tableau incluye alertas visuales automáticas cuando el costo logístico por tonelada supera el umbral de rentabilidad ante fluctuaciones arancelarias.",
+    "Se entrega un script reproducible en Python/R documentado con la estimación de reducción de costos operativos de al menos un 12% bajo los escenarios planteados."
   ],
-  "fuente_inspiracion": "EXCELSIOR ²⁹¹²²⁰²⁶.pdf (Incremento del precio del jitomate impacta la inflación en diciembre de 2026 debido a aranceles de EE. UU. y cambios de cultivo en Sinaloa)"
+  "fuente_inspiracion": "EXCELSIOR ²⁹¹²²⁰²⁶.pdf (Impacto del precio del jitomate, aranceles de EE. UU. y cambios de cultivo en Sinaloa)"
 }
