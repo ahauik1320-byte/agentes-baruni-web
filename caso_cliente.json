@@ -1,26 +1,25 @@
 {
-  "fecha": "2026-12-28",
-  "cliente_rol": "Ing. Roberto Beltrán, Director de Operaciones en Logística Integral del Noroeste (Mazatlán)",
-  "empresa_referencia": "Coalition Technologies / Sector Logístico y de Exportación de Sinaloa",
-  "titulo": "Modelado de Resiliencia en Cadenas de Suministro de Exportación ante Ciberincidentes y Riesgos Operativos",
+  "fecha": "2026-12-29",
+  "cliente_rol": "Ing. Roberto Gaxiola, Director de Operaciones en Agroexportadora del Valle de Culiacán",
+  "empresa_referencia": "Echodyne / Coalition Technologies (Adaptado a cadena de suministro agrícola)",
+  "titulo": "Modelado de Exposición Arancelaria y Reasignación Dinámica de Flotas Agrícolas ante la Volatilidad del Jitomate en Sinaloa",
   "nivel": "Avanzado",
   "stack_sugerido": [
-    "SQL",
     "BigQuery",
-    "R",
     "Python",
-    "Tableau"
+    "Tableau",
+    "SQL"
   ],
-  "contexto_negocio": "Con el ascenso de México al séptimo lugar en exportación de mercancías, nuestra flota en el sur de Sinaloa enfrenta una doble presión: optimizar las rutas de salida hacia los puertos y blindar la telemetría ante incidentes de ciberseguridad y reportes de seguridad en carreteras. Necesitamos un modelo analítico robusto para auditar el rendimiento y detectar anomalías en tiempo real.",
+  "contexto_negocio": "Hola. Necesito que te pongas la camiseta de inmediato. Con el incremento del 58.2% en el precio del jitomate reportado este diciembre por cambios de cultivo en Sinaloa y los nuevos aranceles de EE. UU., nuestra operación logística está sufriendo desviaciones severas en los costos de distribución hacia la frontera norte y los centros de abasto nacionales como Iztapalapa. Requiero que analices la telemetría de nuestras unidades y los costos marginales para blindar la rentabilidad de las rutas de exportación.",
   "requisitos": [
-    "Diseñar una consulta en BigQuery y SQL para procesar más de 500,000 registros de telemetría de flota, cruzando marcas de tiempo con alertas de ciberdelitos y reportes de incidentes viales.",
-    "Desarrollar un script en R o Python que implemente un algoritmo de detección de anomalías (Isolation Forest o DBSCAN) sobre los tiempos de tránsito y paradas no autorizadas en las rutas de exportación sinaloenses.",
-    "Construir un dashboard interactivo en Tableau que exponga los KPIs de eficiencia logística, riesgos de seguridad en rutas y desvíos financieros por consumo de combustible."
+    "Extraer y procesar mediante BigQuery y Python el histórico de costos de combustible, tiempos de tránsito y mermas por variaciones de temperatura en las rutas de transporte desde Culiacán hasta los hubs de distribución.",
+    "Cruzar en un modelo analítico los datos macroeconómicos de inflación agropecuaria y aranceles con los costos operativos por kilómetro de nuestra flota.",
+    "Desarrollar un tablero interactivo en Tableau que permita simular escenarios de reasignación de rutas ante fluctuaciones extremas de precios y restricciones logísticas."
   ],
   "criterios_aceptacion": [
-    "El pipeline en BigQuery procesa los datos en menos de 45 segundos sin errores de sintaxis.",
-    "El modelo predictivo identifica al menos un 95% de las desviaciones anómalas en los corredores logísticos evaluados.",
-    "El tablero en Tableau incluye filtros dinámicos por zona de riesgo en Sinaloa y permite exportar reportes ejecutivos automatizados."
+    "El script en BigQuery/Python debe procesar más de 100,000 registros de telemetría y costos sin errores de rendimiento.",
+    "El tablero en Tableau debe incluir un panel de control de alertas tempranas para identificar rutas con riesgo de pérdida financiera superior al 15%.",
+    "Entregar un reporte ejecutivo con recomendaciones basadas en datos para optimizar los tiempos de entrega y mitigar el impacto arancelario antes del cierre fiscal."
   ],
-  "fuente_inspiracion": "Reporte de México en el séptimo lugar mundial en exportación de mercancías y alertas de ciberdelitos (28122026_AHGO_01.pdf)"
+  "fuente_inspiracion": "EXCELSIOR ²⁹¹²²⁰²⁶.pdf (Incremento del precio del jitomate impacta la inflación en diciembre de 2026 debido a aranceles de EE. UU. y cambios de cultivo en Sinaloa)"
 }

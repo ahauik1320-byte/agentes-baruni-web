@@ -1,11 +1,20 @@
 [
   {
-    "fuente": "Remotive (Coalition Technologies )",
+    "fuente": "Remotive (Coalition Technologies)",
     "region": "EE.UU./Canadá/Remoto (Worldwide)",
     "titulo": "Remote Office Assistant",
-    "resumen": "Pide tareas administrativas, reportería y entrada de datos para operaciones internas. Encaja bien por tus habilidades organizativas y de análisis de datos para reportes.",
+    "resumen": "Ideal por su enfoque en reporting, operaciones internas y entrada de datos. Encaja bien con las habilidades administrativas y analíticas del perfil.",
     "relevancia": "ALTA",
     "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-    "fecha": "2026-12-28"
+    "fecha": "2026-12-29"
+  },
+  {
+    "fuente": "Jobicy (Echodyne)",
+    "region": "Remoto (USA)",
+    "titulo": "Solutions Engineer - Critical Infrastructure",
+    "resumen": "Pide experiencia técnica y manejo de plataformas complejas en tierra o mar. Alineado parcialmente con el trasfondo en operaciones y logística.",
+    "relevancia": "MEDIA",
+    "url": "https://jobicy.com/jobs/173120-solutions-engineer-critical-infrastructure-2",
+    "fecha": "2026-12-29"
   }
 ]
