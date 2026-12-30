@@ -1,25 +1,25 @@
 {
-  "fecha": "2026-12-29",
-  "cliente_rol": "Ing. Roberto Madero, Director de Operaciones en Logística Agrícola del Pacífico",
-  "empresa_referencia": "Sector Agroindustrial de Exportación / Remotive (Operaciones Remotas)",
-  "titulo": "Optimización Dinámica de Costos Logísticos y Mitigación de Margen ante el Impacto Arancelario del Jitomate en Sinaloa",
+  "fecha": "2026-12-30",
+  "cliente_rol": "Ing. Rodrigo Valenzuela, Director de Operaciones en Logística del Pacífico Sur (Mazatlán)",
+  "empresa_referencia": "Coalition Technologies / Operaciones de Flota Sinaloa",
+  "titulo": "Modelado de Exposición a Fraudes por Phishing en Proveedores y Desviación de Rutas de Flota ante la Crisis de Seguridad en Culiacán-Mazatlán",
   "nivel": "Avanzado",
   "stack_sugerido": [
-    "Python",
+    "SQL",
     "BigQuery",
-    "R",
+    "Python",
     "Tableau"
   ],
-  "contexto_negocio": "Hola. Con el reciente incremento del 58.2% en el precio del jitomate al cierre de diciembre de 2026 impulsado por los nuevos aranceles de EE. UU. y cambios en los ciclos de cultivo locales en Sinaloa, nuestra flota de transporte primaria enfrenta presiones severas de márgenes. Necesito que diseñes un modelo analítico que cruce la telemetría de nuestras unidades con las fluctuaciones de precios en centrales de abasto (como Iztapalapa y Guadalajara) y la demanda de exportación vinculada al déficit comercial norteamericano, para reasignar dinámicamente rutas y minimizar mermas operativas.",
+  "contexto_negocio": "Hola. Necesito que te integres rápido a nuestro centro de operaciones aquí en Mazatlán. Con la crisis de seguridad que arrastramos desde Culiacán y el reciente riesgo latente de ataques de *phishing* a nivel internacional que desvían pagos a proveedores, requiero blindar nuestra cadena de suministro. Operamos una flota de distribución regional y necesitamos un modelo analítico que cruce la telemetría de nuestras unidades con las auditorías de pagos a proveedores y rutas alternas ante contingencias de seguridad.",
   "requisitos": [
-    "Desarrollar un pipeline en Python para ingerir y limpiar datos históricos de telemetría de flota y precios de hortalizas en BigQuery.",
-    "Implementar un script en R para realizar un análisis de series de tiempo y regresión multivariada evaluando el impacto de los aranceles en los costos por kilómetro recorrido.",
-    "Construir un tablero ejecutivo en Tableau que simule escenarios de reasignación de rutas de exportación hacia el norte y centros de abasto nacionales según la volatilidad del precio del jitomate."
+    "Diseñar una consulta en BigQuery y SQL para unificar registros de telemetría de flota, costos de combustible y órdenes de compra a proveedores de mantenimiento en las rutas Culiacán-Mazatlán.",
+    "Desarrollar un script en Python (utilizando librerías de detección de anomalías como Isolation Forest) para identificar patrones atípicos en transferencias a proveedores y desviaciones de ruta no autorizadas.",
+    "Construir un dashboard interactivo en Tableau que exponga el riesgo financiero por fraude de proveedores y la eficiencia operativa de las rutas de emergencia."
   ],
   "criterios_aceptacion": [
-    "El modelo en BigQuery procesa más de 500,000 registros de telemetría y precios en menos de 15 segundos mediante consultas optimizadas.",
-    "El reporte en Tableau incluye alertas visuales automáticas cuando el costo logístico por tonelada supera el umbral de rentabilidad ante fluctuaciones arancelarias.",
-    "Se entrega un script reproducible en Python/R documentado con la estimación de reducción de costos operativos de al menos un 12% bajo los escenarios planteados."
+    "El modelo en Python debe lograr una precisión superior al 88% en la identificación de transacciones sospechosas hacia proveedores en la base de datos histórica.",
+    "El pipeline en BigQuery debe procesar y cruzar más de 500,000 registros de telemetría y facturación en menos de 45 segundos.",
+    "El entregable en Tableau debe incluir alertas visuales automatizadas para el equipo directivo ante cualquier discrepancia mayor al 5% en los costos operativos de ruta."
   ],
-  "fuente_inspiracion": "EXCELSIOR ²⁹¹²²⁰²⁶.pdf (Impacto del precio del jitomate, aranceles de EE. UU. y cambios de cultivo en Sinaloa)"
+  "fuente_inspiracion": "Cruzó el impacto de la crisis de seguridad de Culiacán en Mazatlán (Hidrocálido) con el ciberataque de phishing a proveedores (Chicago Tribune) y el perfil operativo de Coalition Technologies."
 }
